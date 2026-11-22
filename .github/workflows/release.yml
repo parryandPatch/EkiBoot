@@ -25,10 +25,12 @@ jobs:
           mkdir -p "$STAGE" artifacts
           cp -R dist/EkiBoot.app "$STAGE/"
           cp Resources/INSTALL.txt "$STAGE/"
+          ln -s /Applications "$STAGE/Applications"
           ditto -c -k --keepParent "$STAGE" "artifacts/EkiBoot-$TAG-macOS.zip"
-          shasum -a 256 "artifacts/EkiBoot-$TAG-macOS.zip" > artifacts/SHA256SUMS.txt
+          hdiutil create -volname "EkiBoot $TAG" -srcfolder "$STAGE" -ov -format UDZO "artifacts/EkiBoot-$TAG-macOS.dmg"
+          shasum -a 256 artifacts/EkiBoot-"$TAG"-macOS.zip artifacts/EkiBoot-"$TAG"-macOS.dmg > artifacts/SHA256SUMS.txt
       - name: Upload assets
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ github.event.release.tag_name }}
-        run: gh release upload "$TAG" "artifacts/EkiBoot-$TAG-macOS.zip" artifacts/SHA256SUMS.txt --clobber
+        run: gh release upload "$TAG" "artifacts/EkiBoot-$TAG-macOS.dmg" "artifacts/EkiBoot-$TAG-macOS.zip" artifacts/SHA256SUMS.txt --clobber

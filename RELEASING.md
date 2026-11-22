@@ -14,6 +14,7 @@ Create a release
 6. Write a few lines about what changed.
 7. Click **Publish release**.
 8. Wait a couple of minutes. The **Release** workflow builds a universal app and attaches:
+   * `EkiBoot-v1.0.0-macOS.dmg` — recommended; open it and double-click `EkiBoot.app`, or drag it to Applications
    * `EkiBoot-v1.0.0-macOS.zip`
    * `SHA256SUMS.txt`
 
@@ -34,7 +35,7 @@ If the upload fails
 What users download
 -------------------
 
-The zip contains `EkiBoot.app` and `INSTALL.txt`. It runs on Apple Silicon and Intel Macs with macOS 12 or later. Because the app is ad-hoc signed, macOS may ask them to right-click and choose **Open**, or to run:
+Both downloads contain `EkiBoot.app` and `INSTALL.txt`. The DMG also includes an `Applications` shortcut. They run on Apple Silicon and Intel Macs with macOS 12 or later. Because the app is ad-hoc signed, macOS may ask users to right-click and choose **Open**, or to run:
 
 ```bash
 xattr -cr /Applications/EkiBoot.app

@@ -40,7 +40,7 @@ Tests
 Releases
 --------
 
-Ready-made universal builds for Apple Silicon and Intel Macs are attached to the GitHub Releases page of this repository. Users do not need to build the app.
+Ready-made universal builds for Apple Silicon and Intel Macs are attached to the GitHub Releases page of this repository. Download the DMG to open EkiBoot directly or drag it to Applications. A zip is also available. Users do not need to build the app.
 
 Additional information
 ----------------------

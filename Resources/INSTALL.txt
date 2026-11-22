@@ -1,0 +1,13 @@
+EkiBoot for macOS 12 or later (Apple Silicon and Intel)
+
+1. Download EkiBoot-*-macOS.zip from the GitHub Releases page.
+2. Unzip it and move EkiBoot.app to /Applications.
+3. Open EkiBoot. Because the app is ad-hoc signed, macOS may warn that it
+   cannot be opened. Right-click EkiBoot.app, choose Open, then Open again.
+   Alternatively, run this in Terminal:
+
+       xattr -cr /Applications/EkiBoot.app
+
+4. Step 2 erases the selected USB drive. Back up anything important first.
+
+Log file: ~/Library/Logs/EkiBoot/EkiBoot.log

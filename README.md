@@ -6,6 +6,11 @@ EkiBoot: Windows Bootable USB Maker for macOS
 
 EkiBoot is a small macOS app that creates a Windows 10 or Windows 11 bootable USB drive by following a step-by-step guide.
 
+Screenshot
+--------
+![Step 1 Page](/Images/ekiboot_screen.png)
+
+
 Features
 --------
 
